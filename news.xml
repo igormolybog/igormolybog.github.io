@@ -5,8 +5,15 @@
     <link>https://igormolybog.github.io/</link>
     <description>Updates from the News section</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:33:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 20:57:45 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://igormolybog.github.io/news.xml" />
+    <item>
+      <title>Our paper [https://proceedings</title>
+      <link>https://proceedings.mlr.press/v276/elachqar26a.html</link>
+      <guid isPermaLink="false">389aa4f14092295e3dd4aa15aeeda383d8129d71</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <description>November 2026: Our paper DCVLR: Data Curation for Vision Language Reasoning Competition (https://proceedings.mlr.press/v276/elachqar26a.html) has been published in the Proceedings of the NeurIPS 2023-2025 Competition Track (https://proceedings.mlr.press/v276/) (PMLR vol. 276). It describes the NeurIPS 2025 DCVLR (https://dcvlr-neurips.github.io/) challenge, where our ECE 605 team won First Place.</description>
+    </item>
     <item>
       <title>HawAII is proud to host our alumnus [https://www</title>
       <link>https://www.linkedin.com/in/maxwellpauly/</link>
