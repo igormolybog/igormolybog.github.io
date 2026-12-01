@@ -5,8 +5,15 @@
     <link>https://igormolybog.github.io/</link>
     <description>Updates from the News section</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:57:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:41:00 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://igormolybog.github.io/news.xml" />
+    <item>
+      <title>We are assembling a team to participate in the [https://cic</title>
+      <link>https://cic.ironsite.ai/</link>
+      <guid isPermaLink="false">02a581129e4495f229cb77d08945679b9bc2431f</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>December 2026: We are assembling a team to participate in the Construction Innovation Challenge 2027 (https://cic.ironsite.ai/), building hardware-software products that automate hazardous tasks in the construction industry. Applications are due January 15. Please reach out if you are interested in collaborating!</description>
+    </item>
     <item>
       <title>Our paper [https://proceedings</title>
       <link>https://proceedings.mlr.press/v276/elachqar26a.html</link>
