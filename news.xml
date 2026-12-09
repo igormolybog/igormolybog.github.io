@@ -5,8 +5,15 @@
     <link>https://igormolybog.github.io/</link>
     <description>Updates from the News section</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:28:49 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://igormolybog.github.io/news.xml" />
+    <item>
+      <title>Our paper [https://arxiv</title>
+      <link>https://arxiv.org/abs/2612.12026</link>
+      <guid isPermaLink="false">053d3d1c024783c5895d74ccbcb292acdbad1e6b</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>December 2026: Our paper A Small-Model Approach to Zero-Shot Perturbation Response Prediction (https://arxiv.org/abs/2612.12026) has been accepted to the main track of AAAI-27 (https://aaai.org/conference/aaai/aaai-27/)! It is the culmination of our work on the Virtual Cell Challenge 2025 (https://virtualcellchallenge.org/), led by Yusif Mukhtarov (https://www.linkedin.com/in/yusif-mukhtarov/) and Aleksandr Sharipov (https://www.linkedin.com/in/aleksandr-sharipov/). We show that a compact model outperforms published generative single-cell models at predicting cellular responses to unseen genetic perturbations.</description>
+    </item>
     <item>
       <title>We are assembling a team to participate in the [https://cic</title>
       <link>https://cic.ironsite.ai/</link>
