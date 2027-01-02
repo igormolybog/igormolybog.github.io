@@ -5,8 +5,15 @@
     <link>https://igormolybog.github.io/</link>
     <description>Updates from the News section</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:06:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:05:13 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://igormolybog.github.io/news.xml" />
+    <item>
+      <title>Our paper [https://hdl</title>
+      <link>https://hdl.handle.net/10125/113658</link>
+      <guid isPermaLink="false">f9742b9eafa130caf5e92b616a713dd4fa7dd318</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+      <description>January 2027: Our paper Alu: Aligning a Generative AI Class Companion with Instructor Pedagogy to Address Instructional Challenges (https://hdl.handle.net/10125/113658), led by Quang Loc Lam (https://shidler.hawaii.edu/itm/directory/quang-loc-lam), is now published in the proceedings of HICSS-60 (https://hicss.hawaii.edu/)! We show that aligning an AI class companion with the instructor's pedagogy, on top of retrieval from course materials, is essential to make it a true learning tool.</description>
+    </item>
     <item>
       <title>HawAII is seeking a Graduate Assistant to join the NOAA-funded Cooperative Institute Fostering Aquaculture Research and Marketing (CIFARM...</title>
       <link>https://forms.gle/3mRCfpKQMzCskRfc8</link>
